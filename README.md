@@ -1,6 +1,6 @@
 # Neighbourhood Association Portal
 
-A web portal built for a real neighbourhood association in Tres Cantos, near Madrid. Neighbours can book the community room, borrow books, send proposals for the town council and ask for things the centre needs. The people who run the association review everything from one place.
+A web portal built for a neighbourhood association in Tres Cantos, near Madrid, which uses it today. Neighbours can book the community room, borrow books, send proposals for the town council and ask for things the centre needs. The people who run the association review everything from one place.
 
 ![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=nextdotjs) ![React](https://img.shields.io/badge/React-19-149ECA?logo=react&logoColor=white) ![Django](https://img.shields.io/badge/Django%20REST-6-092E20?logo=django) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-ready-4169E1?logo=postgresql&logoColor=white)
 
